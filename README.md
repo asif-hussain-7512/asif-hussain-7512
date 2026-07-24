@@ -1,19 +1,39 @@
-<h1 align="center">Hi 👋, I'm Asif Hussain</h1>
-<h3 align="center">Computer Science Engineering Student | AI • Cybersecurity • Cloud • Automation</h3>
+<!-- ========================= -->
+<!--        HEADER             -->
+<!-- ========================= -->
 
 <p align="center">
-  <a href="https://github.com/asif-hussain-7512">
-    <img src="https://komarev.com/ghpvc/?username=asif-hussain-7512&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
-  </a>
+  <img src="https://via.placeholder.com/1200x300.png?text=ASIF+HUSSAIN" alt="Banner">
+</p>
+
+<h1 align="center">Hi 👋, I'm Asif Hussain</h1>
+
+<h3 align="center">
+Computer Science Engineering Student | AI • Cybersecurity • Cloud • Full Stack
+</h3>
+
+<p align="center">
+
+<a href="https://github.com/asif-hussain-7512">
+<img src="https://komarev.com/ghpvc/?username=asif-hussain-7512&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+</a>
+
+<a href="https://github.com/asif-hussain-7512?tab=followers">
+<img src="https://img.shields.io/github/followers/asif-hussain-7512?logo=github&style=for-the-badge"/>
+</a>
+
 </p>
 
 ---
 
-## 🚀 About Me
+# 👨‍💻 About Me
 
-🎓 B.Tech Computer Science Engineering Student at **Amal Jyothi College of Engineering**
+🎓 B.Tech Computer Science Engineering Student
+
+🏫 Amal Jyothi College of Engineering
 
 💡 Passionate about
+
 - Artificial Intelligence
 - Cybersecurity
 - Cloud Computing
@@ -21,88 +41,70 @@
 - Full Stack Development
 - Open Source
 
-🌱 Currently learning
+🌱 Currently Learning
+
 - Machine Learning
-- Ethical Hacking
 - Azure Cloud
+- Ethical Hacking
 - Python
-- n8n Automation
+- Java
+- React
 
-🎯 Goal
+🚀 Goal
 
-To build impactful software that solves real-world problems while continuously learning new technologies.
+> Build impactful software that solves real-world problems.
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠 Tech Stack
 
-### Languages
+<p align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<a href="https://skillicons.dev">
 
-Learning Java • JavaScript • HTML • CSS
+<img src="https://skillicons.dev/icons?i=python,java,html,css,js,git,github,vscode,linux,azure,mysql"/>
 
-### AI & Automation
+</a>
 
-- Artificial Intelligence
-- n8n Workflow Automation
-- AI Tools
-- Prompt Engineering
+</p>
 
-### Cloud
+---
 
-- Microsoft Azure
+# 💼 Experience
 
-### Cybersecurity
+## 🚀 Corizo Edutech
 
-- Ethical Hacking
-- Information Security
-- Network Security
-
-### Other Skills
-
+- Research
+- Educational Technology
 - Data Analysis
-- Project Management
-- Problem Solving
 - Team Collaboration
 
 ---
 
-## 📚 Certifications
+## 🚀 Alpha Innovation
 
-🏅 Microsoft Azure
-
-🏅 n8n Workflow Automation
-
-🏅 Artificial Intelligence
-
-🏅 Cybersecurity
-
-🏅 Ethical Hacking
-
----
-
-## 💼 Experience
-
-### Corizo Edutech
-**Intern (Current)**
-
-- Educational Technology
-- Research
-- Data Analysis
-- Project Collaboration
-
-### Alpha Innovation
-**Intern**
-
-- Project Documentation
 - Educational Content
+- Project Documentation
 - Workshop Support
 - Team Collaboration
 
 ---
 
-## 🌍 Communities
+# 📜 Certifications
+
+✅ Microsoft Azure
+
+✅ n8n Workflow Automation
+
+✅ Artificial Intelligence
+
+✅ Cybersecurity
+
+✅ Ethical Hacking
+
+---
+
+# 🌍 Communities
 
 - μLearn Tech Team
 - ACM AJCE Student Chapter
@@ -110,21 +112,23 @@ Learning Java • JavaScript • HTML • CSS
 
 ---
 
-## 🚀 Featured Projects
+# 🚀 Featured Projects
 
-🔹 Personal Portfolio Website
+🟢 Personal Portfolio Website
 
-🔹 AES Portal Enhancement
+🟢 AES Portal Improvement
 
-🔹 MUFIFA 2026 Challenges
+🟢 AI Projects
 
-🔹 AI & Automation Projects
+🟢 Cybersecurity Labs
 
-🔹 Cybersecurity Labs
+🟢 MUFIFA 2026 Challenges
+
+🟢 Open Source Contributions
 
 ---
 
-## 📈 GitHub Stats
+# 📊 GitHub Stats
 
 <p align="center">
 
@@ -136,7 +140,7 @@ Learning Java • JavaScript • HTML • CSS
 
 ---
 
-## 🔥 GitHub Streak
+# 🔥 GitHub Streak
 
 <p align="center">
 
@@ -146,42 +150,58 @@ Learning Java • JavaScript • HTML • CSS
 
 ---
 
-## 🏆 GitHub Trophies
+# 🏆 GitHub Trophies
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=asif-hussain-7512&theme=tokyonight&margin-w=15&margin-h=15"/>
+<img src="https://github-profile-trophy.vercel.app/?username=asif-hussain-7512&theme=tokyonight&column=4"/>
 
 </p>
 
 ---
 
-## 📊 Contribution Graph
+# 📈 Activity Graph
 
-[![Asif's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=asif-hussain-7512&theme=tokyo-night)](https://github.com/asif-hussain-7512)
+<p align="center">
 
----
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=asif-hussain-7512&theme=tokyo-night"/>
 
-## 📫 Connect With Me
-
-📧 Email
-
-asifhussain20071002@gmail.com
-
-💼 LinkedIn
-
-https://www.linkedin.com/in/asif-hussain-1b1835380
-
-🌐 Portfolio
-
-Coming Soon...
+</p>
 
 ---
 
-## 💬 Quote
+# 📫 Connect With Me
 
-> "Learning never exhausts the mind. Building never stops the journey."
+<p align="center">
+
+<a href="mailto:asifhussain20071002@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/asif-hussain-1b1835380">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://github.com/asif-hussain-7512">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://asif-hussain-7512.github.io">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome"/>
+</a>
+
+</p>
 
 ---
 
-⭐ If you like my work, consider giving a star to my repositories!
+# 💭 Quote
+
+> **"Stay curious. Keep building. Never stop learning."**
+
+---
+
+<p align="center">
+
+⭐ Thanks for visiting my profile!
+
+</p>
