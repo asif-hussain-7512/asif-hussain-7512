@@ -2,9 +2,7 @@
 <!--        HEADER             -->
 <!-- ========================= -->
 
-<p align="center">
-  <img src="https://via.placeholder.com/1200x300.png?text=ASIF+HUSSAIN" alt="Banner">
-</p>
+
 
 <h1 align="center">Hi 👋, I'm Asif Hussain</h1>
 
