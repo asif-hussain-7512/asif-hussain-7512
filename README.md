@@ -15,8 +15,7 @@ CSE Student @ AJCE · AI · Cybersecurity · Game Dev · VFX · DevOps
 
 <p align="center">
   <a href="https://asif-hussain-7512.github.io">🌐 Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/asif-hussain-1b1835380">LinkedIn</a> ·
-  <a href="mailto:asifhussain20071002@gmail.com">Email</a>
+  <a href="https://www.linkedin.com/in/asif-hussain-1b1835380">LinkedIn</a>
 </p>
 
 ---
@@ -67,9 +66,9 @@ I'm a B.Tech Computer Science and Engineering student (batch 2025–29) at **Ama
 |---------|------------|
 | 🌐 **Developer Portfolio** | Next.js portfolio with Home, About, Projects, Skills and Contact sections |
 | 🕵️ **Digital Detective: Crime Case Solver** | Java DSA project using linked lists, graphs, stacks and queues |
-| ⚽ **PitchScope** | Football news portal built for the MUFIFA 2026 Enigma web challenge |
 | 🔎 **MUFIFA 2026 Enigma Challenges** | OSINT and web security challenge write-ups |
-| 🗄️ **Online Course Registration System** | DBMS lab project (SQL, PL/SQL, MongoDB, Cassandra) |
+| 🏫 **AES Portal Improvement** | Improvements to the college AES portal |
+| 🛡️ **Cybersecurity Labs** | Hands-on ethical hacking and security lab work |
 | 🎪 **AiTHRA 2026 Events** | Event planning for the AJCE tech fest with μLearn AJC |
 
 > 📌 Add repository links to each project once they are public.
@@ -79,7 +78,11 @@ I'm a B.Tech Computer Science and Engineering student (batch 2025–29) at **Ama
 ## 📜 Certifications & Learning
 
 - **NPTEL:** Computer Graphics · Linear Algebra for ML and Quantum Computing · Electrophysiology of the Heart
-- **Workshops:** n8n Workflow Automation (Blankspace Community)
+- **Microsoft Azure**
+- **Artificial Intelligence**
+- **Cybersecurity**
+- **Ethical Hacking**
+- **n8n Workflow Automation** (Blankspace Community workshop)
 - **Currently learning:** Machine Learning · Ethical Hacking · Azure · DevOps · Python · Java · React
 
 ---
