@@ -67,7 +67,6 @@ I'm a B.Tech Computer Science and Engineering student (batch 2025–29) at **Ama
 | 🌐 **Developer Portfolio** | Next.js portfolio with Home, About, Projects, Skills and Contact sections |
 | 🕵️ **Digital Detective: Crime Case Solver** | Java DSA project using linked lists, graphs, stacks and queues |
 | 🔎 **MUFIFA 2026 Enigma Challenges** | OSINT and web security challenge write-ups |
-| 🏫 **AES Portal Improvement** | Improvements to the college AES portal |
 | 🛡️ **Cybersecurity Labs** | Hands-on ethical hacking and security lab work |
 | 🎪 **AiTHRA 2026 Events** | Event planning for the AJCE tech fest with μLearn AJC |
 
